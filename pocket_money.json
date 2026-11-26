@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-11-26",
+    "type": "Received",
+    "category": "Books",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-26",
+    "type": "Received",
+    "category": "Food",
+    "amount": 100.0,
+    "note": ""
+  }
+]

@@ -1,0 +1,14 @@
+date,type,category,amount,note
+2026-09-01,Received,Allowance,5000,Monthly allowance
+2026-09-03,Spent,Food,250,Canteen lunch
+2026-09-05,Spent,Travel,120,Bus pass top-up
+2026-09-10,Spent,Books,600,Python reference book
+2026-09-15,Received,Gift,1000,Birthday gift
+2026-09-20,Spent,Entertainment,400,Movie
+2026-10-01,Received,Allowance,5000,Monthly allowance
+2026-10-04,Spent,Food,300,Snacks
+2026-10-12,Spent,Shopping,1500,Headphones
+2026-10-18,Spent,Bills,299,Mobile recharge
+2026-11-01,Received,Allowance,5000,Monthly allowance
+2026-11-08,Spent,Travel,450,Train ticket
+2026-11-14,Spent,Food,380,Dinner with friends
